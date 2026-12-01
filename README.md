@@ -2,8 +2,11 @@
   <img src=".github/assets/banner.svg" alt="TFT Meta &amp; Patch Telemetry Banner" width="100%" />
 
   <p>
+    <a href="https://apextft.com">
+      <img src="https://img.shields.io/badge/Canl%C4%B1%20AI%20Ko%C3%A7-ApexTFT.com-f0c374?style=flat-square" alt="ApexTFT Live Platform" />
+    </a>
     <a href="https://apexq.github.io/TFT-Meta-Patch-Telemetry/">
-      <img src="https://img.shields.io/badge/Canl%C4%B1%20Pano-GitHub%20Pages-c89b3c?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Live Dashboard" />
+      <img src="https://img.shields.io/badge/Statik%20Pano-GitHub%20Pages-c89b3c?style=flat-square&amp;logo=githubpages&amp;logoColor=white" alt="Live Dashboard" />
     </a>
     <a href="https://github.com/Apexq/TFT-Meta-Patch-Telemetry/actions/workflows/tft-meta-pipeline.yml">
       <img src="https://github.com/Apexq/TFT-Meta-Patch-Telemetry/actions/workflows/tft-meta-pipeline.yml/badge.svg" alt="TFT Meta Pipeline" />
@@ -27,7 +30,8 @@
 
 **TFT Meta & Patch Telemetry**, Teamfight Tactics için geliştirdiğim kişisel ve tamamen otomatik çalışan bir **meta istihbarat ve yama takip platformudur**. Her yeni canlı yama ve PBE güncellemesi otomatik olarak algılanır; şampiyon/özellik denge değişiklikleri, Master+ kompozisyon trendleri ve yeni set önizlemeleri çift dilli (`TR / EN`) canlı web panosunda yayınlanır.
 
-* **Canlı Web Panosu:** [apexq.github.io/TFT-Meta-Patch-Telemetry](https://apexq.github.io/TFT-Meta-Patch-Telemetry/)
+* **Yeni Nesil AI Koç &amp; Tahta Kurucu (Canlı):** [apextft.com](https://apextft.com) &bull; [Discord](https://discord.gg/tMQAcmGwhZ) &bull; [𝕏 @ApexTFT](https://x.com/ApexTFT)
+* **Arşiv &amp; Statik Telemetri Panosu:** [apexq.github.io/TFT-Meta-Patch-Telemetry](https://apexq.github.io/TFT-Meta-Patch-Telemetry/)
 
 ---
 

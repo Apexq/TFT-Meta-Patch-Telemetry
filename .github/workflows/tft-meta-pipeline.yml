@@ -2,7 +2,7 @@ name: "TFT Set 18 Meta & Patch Intelligence Pipeline"
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 6 * * *"
 
   workflow_dispatch:
     inputs:
