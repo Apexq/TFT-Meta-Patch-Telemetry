@@ -21,15 +21,15 @@ Across 0 real Challenger, Grandmaster, and Master matches, 'Set 18 Meta' leads t
 ## Set 18 Top S-Tier Augments (Riot Policy Compliant)
 | Tier | Augment (EN / TR) | Rarity | Rounds |
 | :---: | :--- | :---: | :---: |
-| **S** | Magic Roll (Büyülü Zarlar) | `Gold` | `3-2` |
-| **S** | Prismatic Ticket (Prizmatik Bilet) | `Prismatic` | `2-1, 3-2` |
-| **S** | The Trait Tree (Özellik Ağacı) | `Prismatic` | `2-1` |
-| **S** | Epic Rolldown (Destansı Yenileme) | `Gold` | `3-2` |
-| **S** | Calculated Loss (Planlı Mağlubiyet) | `Gold` | `2-1` |
-| **S** | Spreading Roots (Yayılan Kökler) | `Gold` | `2-1` |
-| **S** | Pandora's Bench (Pandora'nın Yedekleri) | `Silver` | `2-1, 3-2` |
 | **S** | Hold the Line (Safları Koru) | `Prismatic` | `3-2, 4-2` |
-| **S** | Baron's Lair (Baron'un İni) | `Prismatic` | `3-2, 4-2` |
+| **S** | Tactician's Kitchen (Strateji Ustasının Mutfağı) | `Prismatic` | `2-1` |
+| **S** | The Trait Tree (Özellik Ağacı) | `Prismatic` | `2-1` |
+| **S** | Branching Out (Dallan Budaklan) | `Silver` | `2-1` |
+| **S** | The Trait Tree+ (Özellik Ağacı+) | `Prismatic` | `3-2` |
+| **S** | Prismatic Ticket (Prizmatik Bilet) | `Prismatic` | `2-1, 3-2` |
+| **S** | Magic Roll (Büyülü Zarlar) | `Gold` | `3-2` |
+| **S** | Pandora's Bench (Pandora'nın Yedekleri) | `Silver` | `2-1, 3-2` |
+| **S** | Twin Guardians (İkiz Muhafızlar) | `Silver` | `3-2, 4-2` |
 | **S** | Rolling For Days (Durmadan Yenile) | `Silver` | `3-2, 4-2` |
 
 ## Set 18 Opening Encounters & Tempo Rating (20 Encounters)
@@ -51,4 +51,4 @@ Set 19 (19.1 (PBE)) is now live on PBE with 94 playable champions and 50 traits 
 
 - **Set 19 5-Cost Preview:** **Akali** (K/DA) · **Akali** (True Damage, Freestyle) · **Aphelios** (Heartsteel) · **Dr. Mundo** (Record Mogul, Manager) · **Gwen** (Ionic Spark, Melodic Heart) · **Janna** (Windblessed, Gu Feng, Prodigy) · **Lee Sin** (Gu Feng) · **Miss Fortune** (8-Bit, Hitmaker) · **Mordekaiser** (Pentakill) · **Nidalee** (Mariachi, Choreographer)
 
-*Generated at: 2026-12-03 06:34 UTC | Target Mutator: `TFTSet18`*
+*Generated at: 2026-12-04 14:29 UTC | Target Mutator: `TFTSet18`*
