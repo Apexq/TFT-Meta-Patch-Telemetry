@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15 00:55 UTC",
+  "updated_at": "2026-12-16 02:00 UTC",
   "ddragon_version": "16.24.1",
   "previous_cdragon": "16.23",
   "latest_cdragon": "16.24",
   "previous_label": "18.7",
   "latest_label": "18.8",
-  "pbe_label": "19.1 (PBE)",
+  "pbe_label": "19.2 (PBE)",
   "pbe_set_number": 19,
   "latest_fingerprint": "60ec7fdcdcf025c2",
-  "pbe_fingerprint": "1aa833988ddc6a23",
+  "pbe_fingerprint": "79cdc75a712234aa",
   "riot_api_verified": true,
   "riot_official_key_connected": false
 }
